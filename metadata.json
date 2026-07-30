@@ -1,0 +1,8 @@
+{
+  "name": "darknet.markat",
+  "description": "تطبيق لاختبار وتجربة العناصر والأسماء داخل الملفات واكتشاف الاسم المناسب",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
